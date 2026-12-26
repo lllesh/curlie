@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://curlie.framer.website/sitemap.xml
